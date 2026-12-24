@@ -3,12 +3,12 @@
 W tym folderze są grafiki oraz [film](#film-mschronisko).
 
 ## 1-konto
-**Opis:** mSchronisko to Twoje konto na stronie schroniska. Wypełnisz w nim ankietę adopcyjną, zapiszesz się na spacer z psem, zgłosisz się do wolontariatu albo umówisz grupę na zajęcia. Do logowania wystarczy adres e-mail: schronisko.szczecin.pl/mschronisko
+**Opis:** mSchronisko to Twoje konto na stronie schroniska. Możesz w nim wypełnić ankietę adopcyjną albo zapisać się na spacer z psem. Są tam też zgłoszenia do wolontariatu i na zajęcia dla szkół. Do logowania wystarczy adres e-mail: schronisko.szczecin.pl/mschronisko
 
-**Tekst alternatywny:** Napis: mSchronisko to Twoje konto w schronisku. Adopcja, spacery z psami, wolontariat i zajęcia dla szkół są w jednym miejscu. Pod nim rysunek psa i kota przed niebieskim domem.
+**Tekst alternatywny:** Napis: mSchronisko to Twoje konto w schronisku. Po zalogowaniu wypełnisz ankietę adopcyjną i zapiszesz się na spacer z psem. Pod nim rysunek psa i kota przed niebieskim domem.
 
 ## 2-sprawy
-**Opis:** Adopcja, spacery PsieBiegnijSię, wolontariat oraz zajęcia dla szkół i grup. Te cztery sprawy załatwisz w mSchronisku, w telefonie albo na komputerze: schronisko.szczecin.pl/mschronisko
+**Opis:** W mSchronisku załatwisz cztery sprawy: adopcję, spacery PsieBiegnijSię, wolontariat oraz zajęcia dla szkół i grup. Działa w telefonie i na komputerze: schronisko.szczecin.pl/mschronisko
 
 **Tekst alternatywny:** Napis: Co załatwisz w mSchronisku. Lista z rysunkami: Adopcja, wypełnij ankietę i sprawdź, co dalej z adopcją. PsieBiegnijSię, zapisz się na spacer z psem ze schroniska. Wolontariat, zgłoś się w czasie naboru i sprawdź, co dzieje się z Twoim zgłoszeniem. Zajęcia dla szkół i grup, zgłoś klasę lub grupę na bezpłatne zajęcia.
 
@@ -18,9 +18,9 @@ W tym folderze są grafiki oraz [film](#film-mschronisko).
 **Tekst alternatywny:** Napis: Ankietę adopcyjną wypełnisz w domu. Odpowiedzi zapisują się po każdym kroku, więc możesz przerwać i wrócić później. Pod nim rysunek telefonu z ankietą i kota.
 
 ## 4-sprawa
-**Opis:** Po wysłaniu ankiety zajrzyj do mSchroniska. Zobaczysz, na jakim etapie jest Twoja sprawa i kiedy masz spotkanie. Jeśli masz pytanie, napisz stamtąd do Biura Adopcji.
+**Opis:** Po wysłaniu ankiety zajrzyj do mSchroniska. Zobaczysz, na jakim etapie jest adopcja i kiedy masz spotkanie. Jeśli masz pytanie, napisz stamtąd do Biura Adopcji.
 
-**Tekst alternatywny:** Napis: Sprawdzisz, co dalej z adopcją. W swojej sprawie zobaczysz etap i terminy spotkań. Napiszesz też do Biura Adopcji. Pod nim rysunek telefonu z listą etapów i psa.
+**Tekst alternatywny:** Napis: Sprawdzisz, co dalej z adopcją. Zobaczysz, na jakim jest etapie i kiedy masz spotkanie. Możesz też napisać do Biura Adopcji. Pod nim rysunek telefonu z listą etapów i psa.
 
 ## 5-kalendarz
 **Opis:** Spotkania adopcyjne i spacery PsieBiegnijSię zobaczysz w mSchronisku w jednym kalendarzu. Możesz też dodać je do kalendarza w telefonie.
@@ -40,7 +40,7 @@ W tym folderze są grafiki oraz [film](#film-mschronisko).
 
 Film trwa 38 sekund, ma lektora i muzykę. Pobierz: [film do posta](https://github.com/lukasz-wieckowski/schronisko-grafiki/raw/main/mschronisko/post/film-mschronisko.mp4) (1080 × 1350, 28 MB) albo [film do relacji](https://github.com/lukasz-wieckowski/schronisko-grafiki/raw/main/mschronisko/relacja/film-mschronisko.mp4) (1080 × 1920, 33 MB).
 
-**Opis:** mSchronisko to Twoje konto na stronie schroniska. Wypełnisz w nim ankietę adopcyjną i sprawdzisz, na jakim etapie jest Twoja sprawa. Zapiszesz się na spacer z psem w PsieBiegnijSię, zgłosisz się do wolontariatu i umówisz klasę na bezpłatne zajęcia. Spotkania adopcyjne i spacery dodasz do kalendarza w telefonie. Do logowania wystarczy adres e-mail: schronisko.szczecin.pl/mschronisko
+**Opis:** mSchronisko to Twoje konto na stronie schroniska. Możesz w nim wypełnić ankietę adopcyjną, a potem sprawdzać, co dalej z adopcją. Są tam też zapisy na spacery PsieBiegnijSię i na bezpłatne zajęcia dla szkół, a w czasie naboru zgłoszenia do wolontariatu. Spotkania i spacery dodasz do kalendarza w telefonie. Do logowania wystarczy adres e-mail: schronisko.szczecin.pl/mschronisko
 
 **Tekst alternatywny:** Animacja z papierowych wycinanek z lektorem i muzyką. Wokół telefonu krążą rysunki psa, kota, łapy, serca, kalendarza i tablicy. Kolejne sceny: logowanie adresem e-mail, ankieta adopcyjna, etapy przykładowej sprawy, trzy psy biegnące na smyczach, czesanie kota, autobus szkolny przy tablicy i kalendarz ze spacerem i spotkaniem adopcyjnym. Ostatni napis: Zaloguj się do mSchroniska, schronisko.szczecin.pl/mschronisko.
 

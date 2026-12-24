@@ -26,7 +26,7 @@
 **Tekst alternatywny:** Napis: Zwolnij miejsce, gdy nie możesz przyjść. W Moich spacerach wybierz Nie mogę przyjść. Miejsce może dostać osoba z listy rezerwowej. Pod nim rysunek telefonu ze znakiem rezygnacji i leżącego psa.
 
 ## 6-zdjecia
-**Opis:** Po spacerze dostaniesz e-mail z linkiem do opisu. Napisz, jak zachowywał się pies, i dodaj zdjęcia albo filmy. Organizator wybierze te, które pokażemy na profilu psa. Mogą pomóc mu znaleźć dom.
+**Opis:** Po spacerze dostaniesz e-mail z linkiem do panelu spaceru. Napisz, jak zachowywał się pies, i dodaj zdjęcia albo filmy. Organizator wybierze te, które pokażemy na profilu psa. Mogą pomóc mu znaleźć dom.
 
 **Tekst alternatywny:** Napis: Twoje zdjęcia mogą pomóc psu znaleźć dom. Po spacerze dodaj zdjęcia i napisz, jak było. Organizator wybierze, co pokazać na profilu psa. Pod nim rysunek aparatu, zdjęcia psa i filmu.
 

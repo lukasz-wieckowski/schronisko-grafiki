@@ -14,7 +14,7 @@ Osiem grafik z folderu `post` do jednego posta, w kolejności numerów. Pies na 
 4. Odpowiedz na pytania o dom, domowników i opiekę. Odpowiedzi zapisują się po każdym kroku, więc możesz przerwać i wrócić w ciągu 30 dni od ostatniej zmiany.
 5. Sprawdź odpowiedzi, zaznacz oświadczenia i wybierz „Wyślij ankietę”.
 
-Potwierdzenie przyjdzie e-mailem, a Biuro Adopcji skontaktuje się z Tobą po przeczytaniu ankiety. Wysłanie ankiety nie oznacza jeszcze adopcji, decyzję podejmuje schronisko.
+Potwierdzenie przyjdzie e-mailem. Biuro Adopcji skontaktuje się z Tobą, gdy przeczyta ankietę. Sama ankieta nie oznacza jeszcze adopcji. Decyzję podejmuje schronisko.
 
 Psy i koty do adopcji: schronisko.szczecin.pl/adopcja
 
@@ -25,7 +25,7 @@ Psy i koty do adopcji: schronisko.szczecin.pl/adopcja
 - **3-logowanie:** Napis: 2. Zaloguj się. Podaj adres e-mail, a wyślemy Ci link. Hasło nie jest potrzebne. Pod nim telefon z polem na adres e-mail i przyciskiem Wyślij link do logowania.
 - **4-link:** Napis: 3. Otwórz link. Wybierz Otwórz mSchronisko w e-mailu, a potem jeszcze raz na stronie. Pod nim wiadomość Link do mSchroniska i ekran Zaloguj się. Na obu jest przycisk Otwórz mSchronisko.
 - **5-pytania:** Napis: 4. Wypełnij ankietę. Zapytamy o dom, domowników i opiekę. Pod nim telefon z pierwszym krokiem ankiety i pytaniem o rodzaj miejsca zamieszkania.
-- **6-przerwa:** Napis: Możesz przerwać i wrócić później. Odpowiedzi zapisują się po każdym kroku. Na powrót masz 30 dni od ostatniej zmiany. Pod nim rysunek ankiety z zakładką i kalendarza.
+- **6-przerwa:** Napis: Możesz przerwać i wrócić później. Odpowiedzi zapisują się po każdym kroku. Przechowujemy je przez 30 dni od ostatniej zmiany. Pod nim rysunek ankiety z zakładką i kalendarza.
 - **7-wyslij:** Napis: 5. Sprawdź i wyślij. Popraw odpowiedzi, jeśli trzeba. Zaznacz oświadczenia i wybierz Wyślij ankietę. Pod nim podsumowanie z przyciskami Zmień, zaznaczone oświadczenie i przycisk Wyślij ankietę.
 - **8-co-dalej:** Napis: Po wysłaniu ankiety. Potwierdzenie przyjdzie e-mailem. Pod nim telefon z etapami adopcji psa: ankieta przyjęta, rozmowa z Biurem Adopcji, spacery adopcyjne i decyzja Biura Adopcji.
 
@@ -41,6 +41,6 @@ Film trwa 46 sekund, ma lektora i muzykę. Pobierz: [film do posta](https://gith
 
 Psy i koty do adopcji: schronisko.szczecin.pl/adopcja
 
-**Tekst alternatywny:** Animacja z papierowych wycinanek z lektorem i muzyką. Telefon i komputer pokazują ankietę, obok siedzi kot. Kolejne sceny: profil psa Burka z przyciskiem Wypełnij ankietę przedadopcyjną, logowanie adresem e-mail, link w wiadomości, trzy przykładowe pytania ankiety, kalendarz z 30 dniami na powrót, przycisk Wyślij ankietę i lista kolejnych etapów. Na końcu dłoń głaszcze psa. Ostatni napis: Wybierz zwierzę i wypełnij ankietę, schronisko.szczecin.pl/adopcja.
+**Tekst alternatywny:** Animacja z papierowych wycinanek z lektorem i muzyką. Telefon i komputer pokazują ankietę, obok siedzi kot. Kolejne sceny: profil psa Burka z przyciskiem Wypełnij ankietę przedadopcyjną, logowanie adresem e-mail, link w wiadomości, trzy przykładowe pytania ankiety, kalendarz, który odlicza 30 dni, przycisk Wyślij ankietę i lista kolejnych etapów. Na końcu dłoń głaszcze psa. Ostatni napis: Wybierz zwierzę i wypełnij ankietę, schronisko.szczecin.pl/adopcja.
 
 Napisy na ekranie wystarczą, żeby zrozumieć film bez dźwięku. Muzyka powstała do tego filmu i nie pochodzi z żadnego nagrania. Lektor to głos wygenerowany komputerowo w ElevenLabs. Profil psa i odpowiedzi w ankiecie są przykładowe.

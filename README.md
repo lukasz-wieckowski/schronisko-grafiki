@@ -11,7 +11,7 @@ Gotowe grafiki i filmy do pobrania i publikacji. Konto w serwisie GitHub nie jes
 | Gdy zgubi się pies lub kot | [film](zaginione-zwierze/post) | [film](zaginione-zwierze/relacja) | [opisy](zaginione-zwierze/opisy.md) |
 | mSchronisko | [6 grafik i film](mschronisko/post) | [6 grafik i film](mschronisko/relacja) | [opisy](mschronisko/opisy.md) |
 | PsieBiegnijSię | [6 grafik](psiebiegnijsie/post) | [6 grafik](psiebiegnijsie/relacja) | [opisy](psiebiegnijsie/opisy.md) |
-| Nowe zapisy na PsieBiegnijSię | [8 grafik i film](psiebiegnijsie-nowe-zapisy/post) | [8 grafik i film](psiebiegnijsie-nowe-zapisy/relacja) | [opisy](psiebiegnijsie-nowe-zapisy/opisy.md) |
+| Nowe zapisy na spacery PsieBiegnijSię | [8 grafik i film](psiebiegnijsie-nowe-zapisy/post) | [8 grafik i film](psiebiegnijsie-nowe-zapisy/relacja) | [opisy](psiebiegnijsie-nowe-zapisy/opisy.md) |
 | Jak adoptować psa lub kota | [7 grafik i film](adopcja-krok-po-kroku/post) | [7 grafik i film](adopcja-krok-po-kroku/relacja) | [opisy](adopcja-krok-po-kroku/opisy.md) |
 | Jak wypełnić ankietę adopcyjną | [8 grafik i film](ankieta-adopcyjna/post) | [8 grafik i film](ankieta-adopcyjna/relacja) | [opisy](ankieta-adopcyjna/opisy.md) |
 

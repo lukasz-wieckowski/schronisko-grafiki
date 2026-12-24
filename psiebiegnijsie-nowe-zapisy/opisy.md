@@ -1,4 +1,4 @@
-# Nowe zapisy na PsieBiegnijSię
+# Nowe zapisy na spacery PsieBiegnijSię
 
 W tym folderze jest osiem grafik oraz [film](#film-jak-zapisać-się-na-spacer-i-co-po-nim).
 
@@ -14,15 +14,15 @@ Osiem grafik z folderu `post` do jednego posta, w kolejności numerów. Terminy 
 4. Przy pierwszym zapisie podaj imię i nazwisko, telefon oraz doświadczenie z psami, zaakceptuj regulamin i wybierz „Zapisz się”.
 5. Gdy masz miejsce, dostaniesz e-mail z potwierdzeniem. Termin znajdziesz w mSchronisku, w części „Moje spacery”.
 
-Miejsca dostają osoby w kolejności zapisów. Gdy ich zabraknie, możesz zapisać się na listę rezerwową. Spacery są bezpłatne, dla osób pełnoletnich.
+O miejscu decyduje kolejność zapisów. Gdy miejsc zabraknie, możesz zapisać się na listę rezerwową. Spacery są bezpłatne. Zapisać się mogą osoby pełnoletnie.
 
-Jeśli masz konto w poprzedniej wersji PsieBiegnijSię, zaloguj się w mSchronisku od nowa. Dane ze starej wersji nie zostały przeniesione.
+Jeśli masz konto w poprzedniej wersji PsieBiegnijSię, zaloguj się do mSchroniska od nowa. Danych ze starej wersji nie przenieśliśmy.
 
 Terminy i zapisy: psiebiegnijsie.schronisko.szczecin.pl
 
 **Teksty alternatywne:**
 
-- **1-mschronisko:** Napis: Na spacer z psem zapiszesz się w mSchronisku. Pokazujemy krok po kroku, jak działają nowe zapisy PsieBiegnijSię. Pod nim rysunek telefonu i niebieskiego psa.
+- **1-mschronisko:** Napis: Na spacer z psem zapiszesz się w mSchronisku. Pokazujemy krok po kroku, jak działają nowe zapisy na spacery. Pod nim rysunek telefonu i niebieskiego psa.
 - **2-termin:** Napis: 1. Wybierz termin. Znajdziesz go na stronie PsieBiegnijSię. Przy spacerze wybierz Zapisz się. Pod nim telefon z przykładowym terminem spaceru, miejscem zbiórki przy ul. Zwierzęcy Zakątek 1 i przyciskiem Zapisz się.
 - **3-logowanie:** Napis: 2. Zaloguj się. Podaj adres e-mail, a wyślemy Ci link. Hasło nie jest potrzebne. Pod nim telefon z polem na adres e-mail i przyciskiem Wyślij link do logowania.
 - **4-link:** Napis: 3. Otwórz link. Wybierz Otwórz mSchronisko w e-mailu, a potem jeszcze raz na stronie. Pod nim wiadomość Link do mSchroniska i ekran Zaloguj się. Na obu jest przycisk Otwórz mSchronisko.
@@ -39,9 +39,11 @@ Terminy i zapisy: psiebiegnijsie.schronisko.szczecin.pl
 
 Film trwa 50 sekund, ma lektora i muzykę. Pobierz: [film do posta](https://github.com/lukasz-wieckowski/schronisko-grafiki/raw/main/psiebiegnijsie-nowe-zapisy/post/film-zapis-i-spacer.mp4) (1080 × 1350, 39 MB) albo [film do relacji](https://github.com/lukasz-wieckowski/schronisko-grafiki/raw/main/psiebiegnijsie-nowe-zapisy/relacja/film-zapis-i-spacer.mp4) (1080 × 1920, 46 MB).
 
-**Opis:** Zobacz, jak zapisać się na spacer z psem ze schroniska. Wybierasz termin, podajesz adres e-mail, otwierasz link z wiadomości, uzupełniasz dane i masz miejsce. Na zbiórce organizator przydzieli Ci psa i omówi zasady bezpieczeństwa. Po spacerze dostaniesz e-mail z linkiem do panelu, w którym opiszesz psa i dodasz zdjęcia. Organizator wybierze, co pokazać na profilu psa, a to może pomóc mu znaleźć dom.
+**Opis:** Zobacz, jak zapisać się na spacer z psem ze schroniska. Wybierz termin, podaj adres e-mail i zaloguj się linkiem z wiadomości. Przy pierwszym zapisie uzupełnij swoje dane. Na zbiórce organizator przydzieli Ci psa i omówi zasady bezpieczeństwa.
 
-Spacery są bezpłatne, dla osób pełnoletnich.
+Po spacerze dostaniesz e-mail z linkiem do panelu spaceru. Opisz w nim psa i dodaj zdjęcia. Organizator wybierze te, które pokażemy na profilu psa. Mogą pomóc mu znaleźć dom.
+
+Spacery są bezpłatne. Zapisać się mogą osoby pełnoletnie.
 
 Terminy i zapisy: psiebiegnijsie.schronisko.szczecin.pl
 
