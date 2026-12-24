@@ -14,7 +14,7 @@ Miejsca dostają osoby w kolejności zapisów. Gdy ich zabraknie, możesz zapisa
 
 Jeśli masz konto w poprzedniej wersji PsieBiegnijSię, zaloguj się w mSchronisku od nowa. Dane ze starej wersji nie zostały przeniesione.
 
-Terminy i zapisy: schronisko.szczecin.pl/jak-pomoc/psiebiegnijsie
+Terminy i zapisy: psiebiegnijsie.schronisko.szczecin.pl
 
 **Teksty alternatywne:**
 
@@ -29,4 +29,4 @@ Terminy i zapisy: schronisko.szczecin.pl/jak-pomoc/psiebiegnijsie
 
 ## Relacje
 
-8 grafik z folderu `relacja`, w kolejności numerów. Pod adresem strony jest wolne miejsce na naklejkę z linkiem: https://schronisko.szczecin.pl/jak-pomoc/psiebiegnijsie/
+8 grafik z folderu `relacja`, w kolejności numerów. Pod adresem strony jest wolne miejsce na naklejkę z linkiem: https://psiebiegnijsie.schronisko.szczecin.pl/

@@ -1,12 +1,12 @@
 # PsieBiegnijSię
 
 ## 1-spacer
-**Opis:** PsieBiegnijSię to bezpłatne spacery z psami ze schroniska. Nie musisz być wolontariuszem, wystarczy, że masz skończone 18 lat. Terminy i zapisy: schronisko.szczecin.pl/jak-pomoc/psiebiegnijsie
+**Opis:** PsieBiegnijSię to bezpłatne spacery z psami ze schroniska. Nie musisz być wolontariuszem, wystarczy, że masz skończone 18 lat. Terminy i zapisy: psiebiegnijsie.schronisko.szczecin.pl
 
 **Tekst alternatywny:** Napis: Wyjdź na spacer z psem ze schroniska. PsieBiegnijSię to bezpłatne spacery dla osób pełnoletnich. Pod nim rysunek trzech psów biegnących na smyczach.
 
 ## 2-zapisy
-**Opis:** Wybierz termin na stronie PsieBiegnijSię, zaloguj się do mSchroniska adresem e-mail i zapisz się. Liczy się kolejność zapisów. Terminy: schronisko.szczecin.pl/jak-pomoc/psiebiegnijsie
+**Opis:** Wybierz termin na stronie PsieBiegnijSię, zaloguj się do mSchroniska adresem e-mail i zapisz się. Liczy się kolejność zapisów. Terminy: psiebiegnijsie.schronisko.szczecin.pl
 
 **Tekst alternatywny:** Napis: Jak zapisać się na spacer. Trzy kroki z rysunkami: wybierz termin na stronie PsieBiegnijSię, zaloguj się do mSchroniska adresem e-mail, zapisz się. Gdy masz miejsce, dostaniesz e-mail z potwierdzeniem.
 
@@ -32,4 +32,4 @@
 
 ## Relacje
 
-6 grafik z folderu `relacja`, w kolejności numerów. Pod adresem strony jest wolne miejsce na naklejkę z linkiem: https://schronisko.szczecin.pl/jak-pomoc/psiebiegnijsie/
+6 grafik z folderu `relacja`, w kolejności numerów. Pod adresem strony jest wolne miejsce na naklejkę z linkiem: https://psiebiegnijsie.schronisko.szczecin.pl/
