@@ -2,17 +2,15 @@
 
 Gotowe grafiki do pobrania i publikacji. Konto w serwisie GitHub nie jest potrzebne.
 
-## Media społecznościowe
+## Tematy
 
-| Folder | Grafiki |
-|---|---|
-| [posty](media-spolecznosciowe/posty) | 12 pojedynczych postów o mSchronisku i PsieBiegnijSię |
-| [zapisy](media-spolecznosciowe/zapisy) | 8 grafik do jednego posta: nowe zapisy na PsieBiegnijSię |
-| [adopcja](media-spolecznosciowe/adopcja) | 7 grafik do jednego posta: jak adoptować psa lub kota |
-| [ankieta](media-spolecznosciowe/ankieta) | 8 grafik do jednego posta: jak wypełnić ankietę adopcyjną |
-| [relacje](media-spolecznosciowe/relacje) | 35 relacji na te same tematy |
-
-Teksty do postów i teksty alternatywne: [opisy](media-spolecznosciowe/opisy.md).
+| Temat | Posty | Relacje | Teksty |
+|---|---|---|---|
+| mSchronisko | [6 grafik](mschronisko/post) | [6 grafik](mschronisko/relacja) | [opisy](mschronisko/opisy.md) |
+| PsieBiegnijSię | [6 grafik](psiebiegnijsie/post) | [6 grafik](psiebiegnijsie/relacja) | [opisy](psiebiegnijsie/opisy.md) |
+| Nowe zapisy na PsieBiegnijSię | [8 grafik](psiebiegnijsie-nowe-zapisy/post) | [8 grafik](psiebiegnijsie-nowe-zapisy/relacja) | [opisy](psiebiegnijsie-nowe-zapisy/opisy.md) |
+| Jak adoptować psa lub kota | [7 grafik](adopcja-krok-po-kroku/post) | [7 grafik](adopcja-krok-po-kroku/relacja) | [opisy](adopcja-krok-po-kroku/opisy.md) |
+| Jak wypełnić ankietę adopcyjną | [8 grafik](ankieta-adopcyjna/post) | [8 grafik](ankieta-adopcyjna/relacja) | [opisy](ankieta-adopcyjna/opisy.md) |
 
 ## Wszystkie grafiki naraz
 
@@ -23,6 +21,6 @@ W paczce są zawsze najnowsze wersje plików.
 
 ## Jedna grafika
 
-1. Otwórz folder z listy na górze tej strony.
+1. Wybierz temat w tabeli i otwórz grafiki do posta albo relacji.
 2. Wybierz plik.
 3. Nad podglądem wybierz ikonę pobierania (Download raw file).
