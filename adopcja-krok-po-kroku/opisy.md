@@ -1,5 +1,9 @@
 # Jak adoptować psa lub kota
 
+W tym folderze jest siedem grafik oraz [film](#film-jak-adoptować-psa-lub-kota).
+
+## Grafiki
+
 Siedem grafik z folderu `post` do jednego posta, w kolejności numerów.
 
 **Opis:** Pokazujemy, jak przebiega adopcja psa lub kota ze schroniska.
@@ -27,3 +31,17 @@ Zasady adopcji i cennik: schronisko.szczecin.pl/adopcja
 ## Relacje
 
 7 grafik z folderu `relacja`, w kolejności numerów. Pod adresem strony jest wolne miejsce na naklejkę z linkiem: https://schronisko.szczecin.pl/adopcja/
+
+## Film: jak adoptować psa lub kota
+
+Film trwa 48 sekund, ma lektora i muzykę. Pobierz: [film do posta](https://github.com/lukasz-wieckowski/schronisko-grafiki/raw/main/adopcja-krok-po-kroku/post/film-jak-adoptowac.mp4) (1080 × 1350, 37 MB) albo [film do relacji](https://github.com/lukasz-wieckowski/schronisko-grafiki/raw/main/adopcja-krok-po-kroku/relacja/film-jak-adoptowac.mp4) (1080 × 1920, 43 MB).
+
+**Opis:** Zobacz, jak przebiega adopcja psa lub kota ze schroniska. Przejrzyj profile na stronie, porozmawiaj z opiekunem albo wolontariuszem i wyślij ankietę. Z psem wychodzisz na co najmniej 2 spacery w ciągu 14 dni, a kota poznajesz w schronisku. Po decyzji Biura Adopcji podpiszesz umowę, wniesiesz opłatę adopcyjną i odbierzesz zwierzę. Weź dokument tożsamości, a po kota także transporter.
+
+Adopcje prowadzimy od poniedziałku do soboty, w godzinach 12:00–16:00.
+
+Psy i koty do adopcji: schronisko.szczecin.pl/adopcja
+
+**Tekst alternatywny:** Animacja z papierowych wycinanek z lektorem i muzyką. Pies i kot siadają przed zielonym domem. Kolejne sceny pokazują przebieg adopcji: karty z psami i kotami, ankietę na podkładce, spacer rodziny z psem, głaskanie kota, telefon z etapami przykładowej sprawy, podpisaną umowę i kota wchodzącego do transportera. Potem kot śpi w domu na kanapie, a pies siedzi obok. Ostatni napis: Poznaj psy i koty do adopcji, schronisko.szczecin.pl/adopcja.
+
+Napisy na ekranie wystarczą, żeby zrozumieć film bez dźwięku. Muzyka powstała do tego filmu i nie pochodzi z żadnego nagrania. Lektor to głos wygenerowany komputerowo w ElevenLabs. Sprawa w telefonie jest przykładowa.

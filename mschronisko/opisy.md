@@ -1,5 +1,7 @@
 # mSchronisko
 
+W tym folderze są grafiki oraz [film](#film-mschronisko).
+
 ## 1-konto
 **Opis:** mSchronisko to Twoje konto na stronie schroniska. Wypełnisz w nim ankietę adopcyjną, zapiszesz się na spacer z psem, zgłosisz się do wolontariatu albo umówisz grupę na zajęcia. Do logowania wystarczy adres e-mail: schronisko.szczecin.pl/mschronisko
 
@@ -33,3 +35,13 @@
 ## Relacje
 
 6 grafik z folderu `relacja`, w kolejności numerów. Pod adresem strony jest wolne miejsce na naklejkę z linkiem: https://schronisko.szczecin.pl/mschronisko/
+
+## Film: mSchronisko
+
+Film trwa 38 sekund, ma lektora i muzykę. Pobierz: [film do posta](https://github.com/lukasz-wieckowski/schronisko-grafiki/raw/main/mschronisko/post/film-mschronisko.mp4) (1080 × 1350, 28 MB) albo [film do relacji](https://github.com/lukasz-wieckowski/schronisko-grafiki/raw/main/mschronisko/relacja/film-mschronisko.mp4) (1080 × 1920, 33 MB).
+
+**Opis:** mSchronisko to Twoje konto na stronie schroniska. Wypełnisz w nim ankietę adopcyjną i sprawdzisz, na jakim etapie jest Twoja sprawa. Zapiszesz się na spacer z psem w PsieBiegnijSię, zgłosisz się do wolontariatu i umówisz klasę na bezpłatne zajęcia. Spotkania adopcyjne i spacery dodasz do kalendarza w telefonie. Do logowania wystarczy adres e-mail: schronisko.szczecin.pl/mschronisko
+
+**Tekst alternatywny:** Animacja z papierowych wycinanek z lektorem i muzyką. Wokół telefonu krążą rysunki psa, kota, łapy, serca, kalendarza i tablicy. Kolejne sceny: logowanie adresem e-mail, ankieta adopcyjna, etapy przykładowej sprawy, trzy psy biegnące na smyczach, czesanie kota, autobus szkolny przy tablicy i kalendarz ze spacerem i spotkaniem adopcyjnym. Ostatni napis: Zaloguj się do mSchroniska, schronisko.szczecin.pl/mschronisko.
+
+Napisy na ekranie wystarczą, żeby zrozumieć film bez dźwięku. Muzyka powstała do tego filmu i nie pochodzi z żadnego nagrania. Lektor to głos wygenerowany komputerowo w ElevenLabs. Dane w telefonie są przykładowe.

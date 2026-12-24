@@ -1,5 +1,9 @@
 # Jak wypełnić ankietę adopcyjną
 
+W tym folderze jest osiem grafik oraz [film](#film-jak-wypełnić-ankietę-adopcyjną).
+
+## Grafiki
+
 Osiem grafik z folderu `post` do jednego posta, w kolejności numerów. Pies na ekranie profilu jest zmyślony i tak podpisany.
 
 **Opis:** Adopcja zaczyna się od ankiety przedadopcyjnej. Wypełnisz ją na stronie schroniska, w telefonie albo na komputerze.
@@ -28,3 +32,15 @@ Psy i koty do adopcji: schronisko.szczecin.pl/adopcja
 ## Relacje
 
 8 grafik z folderu `relacja`, w kolejności numerów. Pod adresem strony jest wolne miejsce na naklejkę z linkiem: https://schronisko.szczecin.pl/adopcja/
+
+## Film: jak wypełnić ankietę adopcyjną
+
+Film trwa 46 sekund, ma lektora i muzykę. Pobierz: [film do posta](https://github.com/lukasz-wieckowski/schronisko-grafiki/raw/main/ankieta-adopcyjna/post/film-jak-wypelnic-ankiete.mp4) (1080 × 1350, 35 MB) albo [film do relacji](https://github.com/lukasz-wieckowski/schronisko-grafiki/raw/main/ankieta-adopcyjna/relacja/film-jak-wypelnic-ankiete.mp4) (1080 × 1920, 41 MB).
+
+**Opis:** Ankietę adopcyjną wypełnisz w telefonie albo na komputerze. Otwórz profil psa lub kota, wybierz „Wypełnij ankietę przedadopcyjną” i zaloguj się adresem e-mail, bez hasła. Zapytamy o dom, domowników i opiekę nad zwierzęciem. Odpowiedzi zapisują się po każdym kroku. Możesz przerwać i wrócić w ciągu 30 dni od ostatniej zmiany. Po wysłaniu ankiety dostaniesz potwierdzenie e-mailem, a termin spotkania ustalisz z Biurem Adopcji. O adopcji decyduje schronisko.
+
+Psy i koty do adopcji: schronisko.szczecin.pl/adopcja
+
+**Tekst alternatywny:** Animacja z papierowych wycinanek z lektorem i muzyką. Telefon i komputer pokazują ankietę, obok siedzi kot. Kolejne sceny: profil psa Burka z przyciskiem Wypełnij ankietę przedadopcyjną, logowanie adresem e-mail, link w wiadomości, trzy przykładowe pytania ankiety, kalendarz z 30 dniami na powrót, przycisk Wyślij ankietę i lista kolejnych etapów. Na końcu dłoń głaszcze psa. Ostatni napis: Wybierz zwierzę i wypełnij ankietę, schronisko.szczecin.pl/adopcja.
+
+Napisy na ekranie wystarczą, żeby zrozumieć film bez dźwięku. Muzyka powstała do tego filmu i nie pochodzi z żadnego nagrania. Lektor to głos wygenerowany komputerowo w ElevenLabs. Profil psa i odpowiedzi w ankiecie są przykładowe.
