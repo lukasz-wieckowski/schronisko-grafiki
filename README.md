@@ -6,6 +6,9 @@ Gotowe grafiki i filmy do pobrania i publikacji. Konto w serwisie GitHub nie jes
 
 | Temat | Posty | Relacje | Teksty |
 |---|---|---|---|
+| Nowa strona schroniska | [film](nowa-strona-schroniska/post) | [film](nowa-strona-schroniska/relacja) | [opisy](nowa-strona-schroniska/opisy.md) |
+| Psy i koty na stronie schroniska | [film](psy-i-koty-na-stronie/post) | [film](psy-i-koty-na-stronie/relacja) | [opisy](psy-i-koty-na-stronie/opisy.md) |
+| Gdy zgubi się pies lub kot | [film](zaginione-zwierze/post) | [film](zaginione-zwierze/relacja) | [opisy](zaginione-zwierze/opisy.md) |
 | mSchronisko | [6 grafik i film](mschronisko/post) | [6 grafik i film](mschronisko/relacja) | [opisy](mschronisko/opisy.md) |
 | PsieBiegnijSię | [6 grafik](psiebiegnijsie/post) | [6 grafik](psiebiegnijsie/relacja) | [opisy](psiebiegnijsie/opisy.md) |
 | Nowe zapisy na PsieBiegnijSię | [8 grafik i film](psiebiegnijsie-nowe-zapisy/post) | [8 grafik i film](psiebiegnijsie-nowe-zapisy/relacja) | [opisy](psiebiegnijsie-nowe-zapisy/opisy.md) |
@@ -17,7 +20,7 @@ Gotowe grafiki i filmy do pobrania i publikacji. Konto w serwisie GitHub nie jes
 1. [Pobierz paczkę ZIP](https://github.com/lukasz-wieckowski/schronisko-grafiki/archive/refs/heads/main.zip).
 2. Rozpakuj ją na komputerze.
 
-Paczka ma około 460 MB. Są w niej zawsze najnowsze wersje plików.
+Paczka ma około 670 MB. Są w niej zawsze najnowsze wersje plików.
 
 ## Jedna grafika albo film
 
