@@ -1,5 +1,9 @@
 # Nowe zapisy na PsieBiegnijSię
 
+W tym folderze jest osiem grafik oraz [film](#film-jak-zapisać-się-na-spacer-i-co-po-nim).
+
+## Grafiki
+
 Osiem grafik z folderu `post` do jednego posta, w kolejności numerów. Terminy na ekranach są przykładowe i tak podpisane.
 
 **Opis:** Na spacery PsieBiegnijSię zapiszesz się teraz w mSchronisku, czyli na swoim koncie na stronie schroniska.
@@ -30,3 +34,17 @@ Terminy i zapisy: psiebiegnijsie.schronisko.szczecin.pl
 ## Relacje
 
 8 grafik z folderu `relacja`, w kolejności numerów. Pod adresem strony jest wolne miejsce na naklejkę z linkiem: https://psiebiegnijsie.schronisko.szczecin.pl/
+
+## Film: jak zapisać się na spacer i co po nim
+
+Film trwa 50 sekund i ma muzykę. Pobierz: [film do posta](https://github.com/lukasz-wieckowski/schronisko-grafiki/raw/main/psiebiegnijsie-nowe-zapisy/post/film-zapis-i-spacer.mp4) (1080 × 1350, 39 MB) albo [film do relacji](https://github.com/lukasz-wieckowski/schronisko-grafiki/raw/main/psiebiegnijsie-nowe-zapisy/relacja/film-zapis-i-spacer.mp4) (1080 × 1920, 46 MB).
+
+**Opis:** Zobacz, jak zapisać się na spacer z psem ze schroniska. Wybierasz termin, podajesz adres e-mail, otwierasz link z wiadomości, uzupełniasz dane i masz miejsce. Na zbiórce organizator przydzieli Ci psa i omówi zasady bezpieczeństwa. Po spacerze dostaniesz e-mail z linkiem do panelu, w którym opiszesz psa i dodasz zdjęcia. Organizator wybierze, co pokazać na profilu psa, a to może pomóc mu znaleźć dom.
+
+Spacery są bezpłatne, dla osób pełnoletnich.
+
+Terminy i zapisy: psiebiegnijsie.schronisko.szczecin.pl
+
+**Tekst alternatywny:** Animacja z papierowych wycinanek z muzyką. Trzy psy biegną na smyczach. Telefon pokazuje kolejne kroki zapisu: wybierz termin, zaloguj się, otwórz link, uzupełnij dane, masz miejsce. Potem pies wychodzi ze schroniska na zbiórkę i idzie na spacer na smyczy. Po spacerze przychodzi e-mail, w telefonie widać opis psa i dodane zdjęcia, a na końcu pies siada przed domem. Ostatni napis: Sprawdź terminy spacerów, psiebiegnijsie.schronisko.szczecin.pl.
+
+Napisy na ekranie wystarczą, żeby zrozumieć film bez dźwięku. Muzyka powstała do tego filmu i nie pochodzi z żadnego nagrania. Termin i panel spaceru w telefonie są przykładowe.
